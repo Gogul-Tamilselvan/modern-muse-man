@@ -64,7 +64,7 @@ function ProductPage() {
           <div className="mt-8">
             <p className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-2">Color · {color}</p>
             <div className="flex gap-2">
-              {product.colors.map((c) => (
+              {product.colors.map((c: { name: string; hex: string }) => (
                 <button key={c.name} onClick={() => setColor(c.name)} title={c.name}
                   className={`h-9 w-9 rounded-full border-2 transition ${color === c.name ? "border-foreground" : "border-border"}`}
                   style={{ background: c.hex }} />
@@ -75,7 +75,7 @@ function ProductPage() {
           <div className="mt-6">
             <p className="text-xs uppercase tracking-[0.15em] text-muted-foreground mb-2">Size</p>
             <div className="flex flex-wrap gap-2">
-              {product.sizes.map((s) => (
+              {product.sizes.map((s: string) => (
                 <button key={s} onClick={() => setSize(s)}
                   className={`min-w-11 h-11 px-4 rounded-full border text-sm transition ${size === s ? "bg-foreground text-background border-foreground" : "border-border hover:border-foreground"}`}>
                   {s}
