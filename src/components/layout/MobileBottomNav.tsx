@@ -4,13 +4,13 @@ import { useStore } from "@/context/StoreContext";
 
 export function MobileBottomNav() {
   const { cartCount } = useStore();
-  const items = [
+  const items: { to: string; label: string; Icon: typeof Home; badge?: number }[] = [
     { to: "/", label: "Home", Icon: Home },
     { to: "/shop", label: "Shop", Icon: Search },
     { to: "/lookbook", label: "Saved", Icon: Heart },
     { to: "/cart", label: "Bag", Icon: ShoppingBag, badge: cartCount },
     { to: "/contact", label: "Me", Icon: User },
-  ] as const;
+  ];
 
   return (
     <div className="lg:hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-50">
