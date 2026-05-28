@@ -36,7 +36,7 @@ function Lookbook() {
 
       <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 md:auto-rows-[14rem]">
         {grid.map((g, i) => (
-          <figure key={i} className={`relative overflow-hidden rounded-3xl hover-zoom ${g.span ?? ""}`}>
+          <figure key={i} className={`relative overflow-hidden rounded-3xl hover-zoom aspect-square md:aspect-auto ${g.span ?? ""}`}>
             <img src={g.src} alt={g.title} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
             <figcaption className="absolute bottom-4 left-4 text-background text-sm">
               <span className="block text-[10px] tracking-[0.22em] uppercase opacity-80">Look 0{i+1}</span>

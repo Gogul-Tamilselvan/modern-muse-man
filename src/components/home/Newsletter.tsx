@@ -17,14 +17,14 @@ export function Newsletter() {
           </div>
           <form
             onSubmit={(e) => { e.preventDefault(); toast.success("You're on the list."); setEmail(""); }}
-            className="flex flex-col sm:flex-row gap-2 bg-background rounded-full p-1.5 border border-border max-w-md md:ml-auto w-full"
+            className="flex flex-col sm:flex-row gap-2 bg-background rounded-[2rem] sm:rounded-full p-1.5 border border-border w-full md:max-w-md md:ml-auto"
           >
             <Input
               type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
               placeholder="you@email.com"
               className="border-0 bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0 h-11 px-4 flex-1"
             />
-            <Button type="submit" className="rounded-full bg-foreground text-background h-11 px-6">
+            <Button type="submit" className="rounded-full bg-foreground text-background h-11 px-6 w-full sm:w-auto">
               Subscribe
             </Button>
           </form>

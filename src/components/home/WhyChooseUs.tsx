@@ -2,7 +2,7 @@ import { Sparkles, Truck, RotateCcw, ShieldCheck, Layers, Headphones } from "luc
 
 const items = [
   { Icon: Sparkles, title: "Premium Quality", text: "Crafted from the world's finest mills." },
-  { Icon: Truck, title: "Fast Shipping", text: "Free worldwide express over $150." },
+  { Icon: Truck, title: "Fast Shipping", text: "Free express delivery over ₹1,999." },
   { Icon: RotateCcw, title: "Easy Returns", text: "30 days, no questions asked." },
   { Icon: ShieldCheck, title: "Secure Payments", text: "Encrypted, PCI-compliant checkout." },
   { Icon: Layers, title: "Limited Drops", text: "New collections every fortnight." },

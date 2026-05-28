@@ -10,9 +10,9 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — Maisön" },
-      { name: "description", content: "Reach the Maisön studio. Stockholm flagship, customer care, press." },
+      { name: "description", content: "Reach the Maisön studio. Mumbai flagship, customer care, press." },
       { property: "og:title", content: "Contact Maisön" },
-      { property: "og:description", content: "Stockholm flagship, customer care, press." },
+      { property: "og:description", content: "Mumbai flagship, customer care, press." },
     ],
   }),
 });
@@ -26,9 +26,9 @@ function Contact() {
       <div className="mt-12 grid md:grid-cols-[1fr_1.2fr] gap-10">
         <div className="space-y-6">
           {[
-            { Icon: MapPin, title: "Flagship", text: "Götgatan 32, 116 21 Stockholm" },
+            { Icon: MapPin, title: "Flagship", text: "14 Linking Road, Bandra West, Mumbai 400050" },
             { Icon: Mail, title: "Email", text: "studio@maison.fashion" },
-            { Icon: Phone, title: "Phone", text: "+46 (0)8 555 010 24" },
+            { Icon: Phone, title: "Phone", text: "+91 98200 10224" },
           ].map((i) => (
             <div key={i.title} className="rounded-3xl border border-border bg-card p-6 flex items-start gap-4">
               <div className="h-11 w-11 rounded-full bg-foreground text-background grid place-items-center"><i.Icon className="h-5 w-5" /></div>

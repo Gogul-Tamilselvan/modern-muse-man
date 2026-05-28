@@ -5,7 +5,7 @@ export function Footer() {
   return (
     <footer className="mt-20 border-t border-border bg-secondary/40">
       <div className="container-px mx-auto max-w-7xl py-16">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+        <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-2">
               <span className="h-7 w-7 rounded-full bg-foreground" />
@@ -42,7 +42,7 @@ export function Footer() {
         </div>
         <div className="mt-14 pt-6 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted-foreground">
           <p>© {new Date().getFullYear()} Maisön Studio. All rights reserved.</p>
-          <p>Crafted in Stockholm · Shipped worldwide</p>
+          <p>Crafted in Mumbai · Shipped across India</p>
         </div>
       </div>
     </footer>

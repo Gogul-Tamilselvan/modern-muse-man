@@ -44,7 +44,7 @@ export function ProductCard({ product }: { product: Product }) {
           <Heart className={`h-4 w-4 ${wished ? "fill-foreground text-foreground" : ""}`} />
         </button>
 
-        <div className="absolute bottom-3 left-3 right-3 flex gap-2 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+        <div className="absolute bottom-3 left-3 right-3 flex gap-2 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 sm:opacity-0 sm:translate-y-2 sm:group-hover:opacity-100 sm:group-hover:translate-y-0 transition-all duration-300 max-sm:opacity-100 max-sm:translate-y-0">
           <Button
             onClick={() => { addToCart(product); toast.success(`${product.name} added to bag`); }}
             className="flex-1 rounded-full bg-foreground text-background hover:bg-foreground/90"
@@ -72,9 +72,9 @@ export function ProductCard({ product }: { product: Product }) {
           </div>
         </div>
         <div className="text-right whitespace-nowrap">
-          <p className="text-[15px] font-medium">${product.price}</p>
+          <p className="text-[15px] font-medium">₹{product.price.toLocaleString('en-IN')}</p>
           {product.compareAt && (
-            <p className="text-xs text-muted-foreground line-through">${product.compareAt}</p>
+            <p className="text-xs text-muted-foreground line-through">₹{product.compareAt.toLocaleString('en-IN')}</p>
           )}
         </div>
       </div>

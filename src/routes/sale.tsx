@@ -29,7 +29,7 @@ function Sale() {
         <div className="absolute -top-20 -right-20 h-72 w-72 rounded-full bg-background/5 blur-3xl" />
       </div>
 
-      <div className="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 md:gap-7">
+      <div className="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5 md:gap-7">
         {onSale.map((p) => <ProductCard key={p.id} product={p} />)}
       </div>
     </section>

@@ -23,22 +23,22 @@ export function LookbookTeaser() {
       </div>
 
       <div className="grid gap-4 md:gap-5 md:grid-cols-3 md:[grid-template-rows:repeat(2,18rem)]">
-        <Link to="/lookbook" className="md:row-span-2 relative overflow-hidden rounded-3xl hover-zoom">
-          <img src={look2} alt="Desert leather" className="h-full w-full object-cover" loading="lazy" />
+        <Link to="/lookbook" className="md:row-span-2 relative overflow-hidden rounded-3xl hover-zoom aspect-[4/5] md:aspect-auto">
+          <img src={look2} alt="Desert leather" className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
           <div className="absolute bottom-5 left-5 text-background">
             <p className="text-xs tracking-[0.22em] uppercase opacity-80">Look 02</p>
             <p className="font-display text-2xl">Desert Leather</p>
           </div>
         </Link>
-        <Link to="/lookbook" className="relative overflow-hidden rounded-3xl hover-zoom min-h-72 md:min-h-0">
-          <img src={look1} alt="Concrete black" className="h-full w-full object-cover" loading="lazy" />
+        <Link to="/lookbook" className="relative overflow-hidden rounded-3xl hover-zoom aspect-[4/3] md:aspect-auto">
+          <img src={look1} alt="Concrete black" className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
           <div className="absolute bottom-5 left-5 text-background">
             <p className="text-xs tracking-[0.22em] uppercase opacity-80">Look 01</p>
             <p className="font-display text-2xl">Concrete Black</p>
           </div>
         </Link>
-        <Link to="/lookbook" className="relative overflow-hidden rounded-3xl hover-zoom min-h-72 md:min-h-0">
-          <img src={look3} alt="Linen suiting" className="h-full w-full object-cover" loading="lazy" />
+        <Link to="/lookbook" className="relative overflow-hidden rounded-3xl hover-zoom aspect-[4/3] md:aspect-auto">
+          <img src={look3} alt="Linen suiting" className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
           <div className="absolute bottom-5 left-5 text-foreground">
             <p className="text-xs tracking-[0.22em] uppercase opacity-80">Look 03</p>
             <p className="font-display text-2xl">Linen Suiting</p>

@@ -48,7 +48,7 @@ function ProductPage() {
             </Badge>
           )}
         </div>
-        <div>
+        <div className="py-2">
           <p className="text-xs tracking-[0.22em] uppercase text-muted-foreground">{product.category}</p>
           <h1 className="mt-2 font-display text-4xl md:text-5xl leading-[0.95]">{product.name}</h1>
           <div className="mt-3 flex items-center gap-3">
@@ -56,8 +56,8 @@ function ProductPage() {
             <span className="text-sm text-muted-foreground">{product.rating} · 1.2k reviews</span>
           </div>
           <div className="mt-5 flex items-baseline gap-3">
-            <span className="font-display text-3xl">${product.price}</span>
-            {product.compareAt && <span className="text-muted-foreground line-through">${product.compareAt}</span>}
+            <span className="font-display text-3xl">₹{product.price.toLocaleString('en-IN')}</span>
+            {product.compareAt && <span className="text-muted-foreground line-through">₹{product.compareAt.toLocaleString('en-IN')}</span>}
           </div>
           <p className="mt-6 text-muted-foreground leading-relaxed">{product.description}</p>
 
@@ -94,10 +94,10 @@ function ProductPage() {
             </Button>
           </div>
 
-          <div className="mt-8 grid grid-cols-3 gap-2 text-xs text-muted-foreground">
-            <div className="flex items-center gap-2"><Truck className="h-4 w-4" /> Free shipping</div>
-            <div className="flex items-center gap-2"><RotateCcw className="h-4 w-4" /> 30-day returns</div>
-            <div className="flex items-center gap-2"><ShieldCheck className="h-4 w-4" /> Secure checkout</div>
+          <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-muted-foreground">
+            <div className="flex items-center gap-2 rounded-2xl border border-border p-3"><Truck className="h-4 w-4 shrink-0" /> Free shipping</div>
+            <div className="flex items-center gap-2 rounded-2xl border border-border p-3"><RotateCcw className="h-4 w-4 shrink-0" /> 30-day returns</div>
+            <div className="flex items-center gap-2 rounded-2xl border border-border p-3"><ShieldCheck className="h-4 w-4 shrink-0" /> Secure checkout</div>
           </div>
         </div>
       </div>

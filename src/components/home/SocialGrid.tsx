@@ -20,7 +20,7 @@ export function SocialGrid() {
           <Instagram className="h-4 w-4" /> Follow
         </a>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-6 gap-3">
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
         {tiles.map((src, i) => (
           <a key={i} href="#" className="group relative aspect-square overflow-hidden rounded-2xl">
             <img src={src} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />

@@ -16,7 +16,7 @@ export const Route = createFileRoute("/shop")({
   }),
 });
 
-const cats = ["All","Shoes","T-Shirts","Hoodies","Jackets","Pants","Caps","Sunglasses","Bags"] as const;
+const cats = ["All","Shoes","T-Shirts","Hoodies","Jackets","Pants","Caps","Sunglasses","Bags","Watches"] as const;
 
 function Shop() {
   const [cat, setCat] = useState<typeof cats[number]>("All");
@@ -32,7 +32,7 @@ function Shop() {
           <p className="text-xs tracking-[0.22em] uppercase text-muted-foreground">All collections</p>
           <h1 className="mt-2 font-display text-5xl md:text-6xl leading-[0.95]">Shop the house.</h1>
         </div>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap gap-2">
           {(["new","low","high"] as const).map((s) => (
             <Button key={s} variant={sort === s ? "default" : "outline"} className="rounded-full" onClick={() => setSort(s)}>
               {s === "new" ? "Newest" : s === "low" ? "Price ↑" : "Price ↓"}
@@ -49,7 +49,7 @@ function Shop() {
         ))}
       </div>
 
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 md:gap-7">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5 md:gap-7">
         {filtered.map((p) => <ProductCard key={p.id} product={p} />)}
       </div>
     </section>
